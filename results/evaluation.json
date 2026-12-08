@@ -1,0 +1,26 @@
+[
+  {
+    "job_id": "job_20261207_202733_a5cdb6",
+    "preset": "campus",
+    "stage": "personalized",
+    "device": "mps",
+    "dtype": "float16",
+    "seed": 42,
+    "steps": 18,
+    "generation_seconds": 31.24,
+    "swap_seconds": 18.44,
+    "face_swap_model": "inswapper_128",
+    "original_resolution": "256x256",
+    "original_frames": 16,
+    "original_fps": 8.0,
+    "original_duration_s": 2.0,
+    "original_size_kb": 81.1,
+    "original_mean_brightness": 83.32,
+    "personalized_resolution": "256x256",
+    "personalized_frames": 16,
+    "personalized_fps": 8.0,
+    "personalized_duration_s": 2.0,
+    "personalized_size_kb": 48.9,
+    "personalized_mean_brightness": 80.23
+  }
+]

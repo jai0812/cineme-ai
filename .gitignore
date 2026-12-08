@@ -1,0 +1,20 @@
+# Environments
+.venv*/
+__pycache__/
+*.pyc
+# Models & weights (large, licensed)
+models/
+*.safetensors
+*.onnx
+*.ckpt
+# Private face photos & inputs
+private/
+# Runs (generated outputs) — only approved samples are committed
+runs/
+# HF / caches
+.cache/
+# OS
+.DS_Store
+
+# Third-party source (not committed)
+vendor/

@@ -1,0 +1,59 @@
+{
+  "job_id": "job_20261207_202733_a5cdb6",
+  "created_at": "2026-12-08T01:27:33.755578+00:00",
+  "updated_at": "2026-12-08T01:33:02.402511+00:00",
+  "stage": "generated",
+  "backend": "AnimateDiff (diffusers)",
+  "checkpoint_id": "emilianJR/epiCRealism",
+  "checkpoint_revision": null,
+  "motion_adapter": "guoyww/animatediff-motion-adapter-v1-5-3",
+  "prompt": "cinematic medium close-up portrait of a fictional adult man walking slowly on a red-brick university campus, warm daylight, face clearly visible and centered, front-facing, shallow depth of field, stable camera, photorealistic, 35mm film look",
+  "negative_prompt": "occluded face, multiple people, crowd, helmet, profile, back of head, abrupt cuts, distorted features, deformed, blurry, low quality, text, watermark",
+  "preset": "campus",
+  "seed": 42,
+  "width": 256,
+  "height": 256,
+  "frame_count": 16,
+  "fps": 8.0,
+  "steps": 18,
+  "guidance_scale": 7.5,
+  "device": "mps",
+  "dtype": "float16",
+  "generation_seconds": 31.24,
+  "original_output": "runs/job_20261207_202733_a5cdb6/original.mp4",
+  "original_output_metadata": {
+    "path": "/Users/jshrma/Documents/GENAI_FINAL/04-CineMe-AI/runs/job_20261207_202733_a5cdb6/original.mp4",
+    "frame_count": 16,
+    "width": 256,
+    "height": 256,
+    "fps": 8.0,
+    "duration_seconds": 2.0,
+    "size_bytes": 83032
+  },
+  "face_swap_model": null,
+  "face_swap_provider": null,
+  "swap_seconds": null,
+  "personalized_output": null,
+  "personalized_output_metadata": null,
+  "source_consent": null,
+  "warnings": [
+    "FaceFusion pipeline validated end-to-end on 2026-12-07 with a throwaway face (47.2s); awaiting user's own photo for the real personalized output."
+  ],
+  "license_references": {
+    "base_model": "emilianJR/epiCRealism (SD1.5 fine-tune) \u2014 CreativeML OpenRAIL-M",
+    "motion_adapter": "guoyww/animatediff-motion-adapter-v1-5-3 \u2014 Apache-2.0",
+    "face_swapper": "FaceFusion \u2014 OpenRAIL-AS; see THIRD_PARTY_NOTICES.md"
+  },
+  "host": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.16"
+  },
+  "generation_route": "local",
+  "evaluation": null,
+  "sampled_frames_original": {
+    "first": "runs/job_20261207_202733_a5cdb6/frames_original/first_frame_000.png",
+    "middle": "runs/job_20261207_202733_a5cdb6/frames_original/middle_frame_008.png",
+    "last": "runs/job_20261207_202733_a5cdb6/frames_original/last_frame_015.png"
+  }
+}

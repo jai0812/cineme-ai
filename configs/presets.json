@@ -1,0 +1,22 @@
+{
+  "campus": {
+    "label": "Campus (daylight)",
+    "prompt": "cinematic medium close-up portrait of a fictional adult man walking slowly on a red-brick university campus, warm daylight, face clearly visible and centered, front-facing, shallow depth of field, stable camera, photorealistic, 35mm film look",
+    "negative_prompt": "occluded face, multiple people, crowd, helmet, profile, back of head, abrupt cuts, distorted features, deformed, blurry, low quality, text, watermark"
+  },
+  "cyberpunk": {
+    "label": "Cyberpunk (neon street)",
+    "prompt": "cinematic medium close-up portrait of a fictional adult man standing in a neon-lit futuristic street at night, soft rim lighting, face clearly visible and centered, front-facing, subtle camera movement, photorealistic, moody color grade",
+    "negative_prompt": "occluded face, multiple people, crowd, helmet, profile, back of head, abrupt cuts, distorted features, deformed, blurry, low quality, text, watermark"
+  },
+  "space": {
+    "label": "Space station",
+    "prompt": "cinematic medium close-up portrait of a fictional adult astronaut inside a bright space station, helmet off, face clearly visible and centered, front-facing, natural expression, stable camera, photorealistic",
+    "negative_prompt": "occluded face, helmet on, multiple people, crowd, profile, back of head, abrupt cuts, distorted features, deformed, blurry, low quality, text, watermark"
+  },
+  "mountain": {
+    "label": "Mountain explorer",
+    "prompt": "cinematic medium close-up portrait of a fictional adult explorer looking toward the camera, snowy mountain background, face clearly visible and centered, front-facing, stable framing, photorealistic, golden hour",
+    "negative_prompt": "occluded face, multiple people, crowd, helmet, profile, back of head, abrupt cuts, distorted features, deformed, blurry, low quality, text, watermark"
+  }
+}
