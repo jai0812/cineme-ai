@@ -8,6 +8,15 @@ fabricated; unknowns are `null`.
 Original generated clip vs. personalized (face-replaced) clip — identical seed,
 prompt and source video, so the only change is the face.
 
+## Evidence screenshot (studio UI, Personalize tab)
+![CineMe AI — Personalize tab: user's own photo (left) and the AI-generated,
+face-replaced result with its burned-in label (right)](img/ui-personalize-evidence.png)
+
+The CineMe AI studio running live: the user's own photo loaded locally (left), the
+original generated clip (centre), and the personalized output on the right carrying
+the "AI-GENERATED · FACE-REPLACED" provenance label. Full-size copy in
+`results/approved-samples/ui-personalize-evidence.png`.
+
 ## Quantitative (run `scripts/evaluate.py` for the live table)
 
 ### Generation — job `job_20261207_202733_a5cdb6` (campus, seed 42)

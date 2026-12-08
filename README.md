@@ -19,6 +19,11 @@ models and open-source inference code; **no model is trained from scratch**.
 | ② Face replacement | **FaceFusion 3.9.2** `headless-run`, model `inswapper_128` | `runs/<job>/personalized_labeled.mp4` |
 | ③ Compare + export | ffmpeg / imageio + run manifest | A/B videos, `manifest.json`, sampled frames |
 
+### Proof (studio UI, live)
+![CineMe AI Personalize tab](docs/img/ui-personalize-evidence.png)
+*The studio with the user's own photo loaded, the generated clip, and the
+face-replaced output labelled AI-generated.*
+
 ### Why AnimateDiff instead of Wan2.1 / LTX-Video
 This machine has **16 GB unified memory**. Wan2.1-T2V-1.3B needs a ~22.7 GB
 umt5-xxl text encoder (~29 GB download); LTX-Video needs a ~19 GB T5-XXL encoder.
